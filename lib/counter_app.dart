@@ -35,7 +35,7 @@ class Mycounter extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.all(8.0),
                 child: Obx(
-                  () =>
+                () =>
                       Text("${getcount.count}", style: TextStyle(fontSize: 35)),
                 ),
               ),
